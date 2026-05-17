@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated / packaged files
+*.rar
+*.zip
+output/
+temp/
+tempCodeRunnerFile.py
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
